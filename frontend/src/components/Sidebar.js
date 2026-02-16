@@ -70,7 +70,7 @@ const Sidebar = ({ isOpen, onClose }) => {
                     {/* Profile Section */}
                     <div className="mt-auto border-t pt-4">
                         <h2 className="text-md font-semibold mb-4 text-gray-800 text-center">
-                            Welcome, Alex Smith
+                            Welcome, User
                         </h2>
                     </div>
                 </div>

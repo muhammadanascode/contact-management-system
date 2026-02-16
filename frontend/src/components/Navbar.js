@@ -58,7 +58,7 @@ const Navbar = () => {
                 {/* User Actions */}
                 <div className="flex items-center gap-2 sm:gap-4">
                     <span className="hidden sm:inline text-xs sm:text-sm text-gray-600">
-                        Welcome, Alex Smith
+                        Welcome, User
                     </span>
 
                     <button className="bg-red-500 text-white px-3 sm:px-4 py-1 sm:py-1.5 rounded-md text-xs sm:text-sm hover:bg-red-600 transition"
